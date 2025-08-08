@@ -1,0 +1,76 @@
+Data Cleaning
+
+#Codes
+
+Step 1: Data Cleaning
+
+A. Rename Columns (snake_case)
+
+df.columns = df.columns.str.strip().str.lower().str.replace(' ', '_')
+
+B. Handle Data Types
+
+df['year'] = df['year'].astype(int)
+df['quarter'] = df['quarter'].astype(int)
+df['visits'] = pd.to_numeric(df['visits'], errors='coerce')
+df['nights'] = pd.to_numeric(df['nights'], errors='coerce')
+df['spend'] = pd.to_numeric(df['spend'], errors='coerce')
+df['sample_size'] = pd.to_numeric(df['sample_size'], errors='coerce')
+
+C. Create a date column
+
+df['date'] = pd.to_datetime(df['year'].astype(str) + 'Q' + df['quarter'].astype(str))
+
+D. Standardize Categorical Columns
+
+for col in ['market', 'purpose', 'travel_mode', 'duration', 'age']:
+    print(f"{col} unique values:", df[col].unique())
+
+Additional Mapping and cleaning (if needed):
+
+df['purpose'] = df['purpose'].str.lower().str.replace('vfr', 'visiting_friends_relatives')
+
+
+Step 2: Feature Engineering
+
+A. Time-based Features
+
+df['year_quarter'] = df['date'].dt.to_period('Q')
+df['month_estimate'] = df['date'] + pd.offsets.MonthBegin(1)  # Approximate monthly point
+
+B. Log Transformations (handle skew)
+
+df['log_visits'] = np.log1p(df['visits'])
+df['log_spend'] = np.log1p(df['spend'])
+df['log_nights'] = np.log1p(df['nights'])
+
+C. Duration Buckets
+(Convert duration to numeric feature if required:)
+
+duration_map = {
+    '1-3 nights': 2,
+    '4-7 nights': 5.5,
+    '8-14 nights': 11,
+    '15+ nights': 16,
+}
+df['duration_days'] = df['duration'].map(duration_map)
+
+
+D. Age Groups Encoding
+(Optional ordinal mapping)
+
+age_order = {'16-24': 1, '25-34': 2, '35-44': 3, '45-54': 4, '55-64': 5, '65+': 6}
+df['age_group'] = df['age'].map(age_order)
+
+Step 3: Grouping for Analysis
+
+A. Total visits/spend by year, market, purpose:
+
+summary = df.groupby(['year', 'market', 'purpose'])[['visits', 'spend']].sum().reset_index()
+
+B. Urban vs Rural Segmentation
+Once you tag countries or routes as urban/rural destinations (based on later integration), we can group as:
+
+df['region_type'] = df['market'].map(urban_rural_dict)
+
+

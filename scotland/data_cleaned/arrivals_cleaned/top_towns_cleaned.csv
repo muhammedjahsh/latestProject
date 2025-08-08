@@ -1,0 +1,416 @@
+Rank,Town/City,Visits,Year
+2,Edinburgh,2323.7454856424947,2023
+3,Manchester,1720.6553800782658,2023
+4,Birmingham,933.8358023702253,2023
+5,Liverpool,899.6614821973754,2023
+6,Glasgow,685.1813536289266,2023
+7,Bristol,568.5488957068445,2023
+8,Oxford,449.63678133210755,2023
+9,Cambridge,444.00376094914355,2023
+10,Brighton / Hove,441.2074172479426,2023
+11,Cardiff,312.70311353606064,2023
+12,Bath,312.5472444791949,2023
+13,Leeds,290.86739103550906,2023
+14,Inverness,284.6064941800911,2023
+15,York,275.55368534392977,2023
+16,Crawley,221.39638134567872,2023
+17,Nottingham,216.8134458600167,2023
+18,Aberdeen,215.95767877941066,2023
+19,Newcastle upon Tyne,208.86346652244947,2023
+20,Reading,204.20964323215838,2023
+2,Edinburgh,1798.7430264494,2022
+3,Manchester,1228.4393994355744,2022
+4,Birmingham,804.5499184991244,2022
+5,Liverpool,675.154165139762,2022
+6,Glasgow,625.9399982365693,2022
+7,Bristol,454.3960129549343,2022
+8,Oxford,443.57590005622416,2022
+9,Cambridge,439.6336991428675,2022
+10,Brighton / Hove,334.98367067216736,2022
+11,Leeds,287.69227294862094,2022
+12,Bath,264.2283003320563,2022
+13,Newcastle-upon-Tyne,248.14840525221922,2022
+14,Cardiff,205.90028233450724,2022
+15,Southampton,204.43289576956326,2022
+16,York,198.87346694498072,2022
+17,Leicester,190.80667165387052,2022
+18,Nottingham,190.5655595184354,2022
+19,Canterbury,172.39162104295366,2022
+20,Crawley,163.97196486706326,2022
+2,Manchester                      Manchester,305.4425493539589,2021
+3,Birmingham                      West Midlands,203.42865606786364,2021
+4,Edinburgh                       Lothian,198.34767030122998,2021
+5,Liverpool                       Merseyside,138.6475349537369,2021
+6,Glasgow                      Glasgow-Gtr/Stclyde,115.9257226966654,2021
+7,Bristol                         Bristol,104.5493716474976,2021
+8,Cambridge                       Cambridgeshire,85.3834957635182,2021
+9,Oxford                          Oxfordshire,78.16745593058255,2021
+10,Brighton / Hove                 East Sussex,67.3458687830484,2021
+11,Southampton                     Hampshire,54.33935480115546,2021
+12,Leeds,52.94633760545099,2021
+13,Newcastle upon Tyne,52.824948110895946,2021
+14,Leicester,50.889303344635174,2021
+15,Nottingham                      Nottinghamshire,42.23189641828745,2021
+16,Milton Keynes,39.55743906116333,2021
+17,Luton,38.03065051513931,2021
+18,Cardiff,37.58439281861291,2021
+19,Chester,35.17703183496727,2021
+20,Reading,32.72194926055591,2021
+2,Edinburgh                       Lothian,2206.351268199376,2019
+3,Manchester                      Manchester,1661.2916251414076,2019
+4,Birmingham                      West Midlands,1111.5048161092845,2019
+5,Liverpool                       Merseyside,844.5562091885355,2019
+6,Glasgow                      Glasgow-Gtr/Stclyde,771.2192508242872,2019
+7,Brighton / Hove                 East Sussex,647.3732604982972,2019
+8,Bristol                         Bristol,635.8684974794197,2019
+9,Oxford                          Oxfordshire,581.0221062258837,2019
+10,Cambridge                       Cambridgeshire,461.56840875243427,2019
+11,Bath                            Somerset,401.45347145956845,2019
+12,Cardiff                         Cardiff,381.89775941219085,2019
+13,Leeds                           West Yorkshire,337.81262331570656,2019
+14,York                            North Yorkshire,297.3401046656162,2019
+15,Newcastle-upon-Tyne             Tyne & Wear,281.78303253202904,2019
+16,Inverness                       Highland,275.14183421835696,2019
+17,Stratford-upon-Avon             Warwickshire,270.72354757880703,2019
+18,Nottingham                      Nottinghamshire,245.42948051679264,2019
+19,Coventry                        West Midlands,245.24518923904347,2019
+20,Reading                         Berkshire,236.57141583249935,2019
+2,Edinburgh                       Lothian,2514.7067914116096,2018
+3,Manchester                      Manchester,1548.0214461706437,2018
+4,Birmingham                      West Midlands,1118.5534911560337,2018
+5,Glasgow                      Glasgow-Gtr/Stclyde,882.2063429320831,2018
+6,Liverpool                       Merseyside,824.3139407184685,2018
+7,Bristol                         Bristol,614.519895365568,2018
+8,Oxford                          Oxfordshire,580.3273464629455,2018
+9,Cambridge                       Cambridgeshire,576.0106405015509,2018
+10,Brighton / Hove                 East Sussex,477.86152389194496,2018
+11,Cardiff                         Cardiff,375.837692287952,2018
+12,Bath                            Somerset,375.4862919244579,2018
+13,Leeds                           West Yorkshire,352.0915659015559,2018
+14,Inverness                       Highland,321.7038007007338,2018
+15,York                            North Yorkshire,315.1005218770141,2018
+16,Aberdeen                        Grampian,244.22835862176788,2018
+17,Nottingham                      Nottinghamshire,236.27335093009336,2018
+18,Reading                         Berkshire,228.8504112046246,2018
+19,Newcastle-upon-Tyne             Tyne & Wear,225.9014807659734,2018
+20,Leicester                       Leicestershire,218.4635924315135,2018
+2,Edinburgh                       Lothian,2193.7223791695933,2017
+3,Manchester                      Manchester,1432.4319347388903,2017
+4,Birmingham                      West Midlands,1109.116025644943,2017
+5,Glasgow                      Glasgow-Gtr/Stclyde,855.2925876741712,2017
+6,Liverpool                       Merseyside,835.5667996890313,2017
+7,Bristol                         Bristol,604.0662615280887,2017
+8,Oxford                          Oxfordshire,600.6336898439132,2017
+9,Cambridge                       Cambridgeshire,572.1473035535889,2017
+10,Brighton / Hove                 East Sussex,509.4299109609299,2017
+11,Cardiff                         Cardiff,400.0649543314638,2017
+12,Bath                            Somerset,391.74508491151755,2017
+13,York                            North Yorkshire,344.8647496397506,2017
+14,Inverness                       Highland,320.01509108763537,2017
+15,Leeds                           West Yorkshire,304.3380478199741,2017
+16,Newcastle-upon-Tyne             Tyne & Wear,294.28958063071093,2017
+17,Aberdeen                        Grampian,281.33054862376673,2017
+18,Nottingham                      Nottinghamshire,262.42145257596843,2017
+19,Windsor                         Berkshire,246.01527181532583,2017
+20,Reading                         Berkshire,239.48883464105444,2017
+2,Edinburgh                       Lothian,1802.936400624677,2016
+3,Manchester                      Manchester,1281.3676025156863,2016
+4,Birmingham                      West Midlands,1128.061030126228,2016
+5,Liverpool                       Merseyside,688.544313502362,2016
+6,Glasgow                      Glasgow-Gtr/Stclyde,672.6484234731932,2016
+7,Oxford                          Oxfordshire,621.9970451664016,2016
+8,Bristol                         Bristol,572.7800108786975,2016
+9,Cambridge                       Cambridgeshire,541.4541449463624,2016
+10,Brighton / Hove                 East Sussex,473.63516847293334,2016
+11,Cardiff                         Cardiff,371.61952746859055,2016
+12,Bath                            Somerset,358.92024231590926,2016
+13,Inverness                       Highland,347.8626979926556,2016
+14,Leeds                           West Yorkshire,337.80352994972964,2016
+15,Nottingham                      Nottinghamshire,310.793920685422,2016
+16,Newcastle-upon-Tyne             Tyne & Wear,305.0023145476115,2016
+17,York                            North Yorkshire,297.83392633694007,2016
+18,Reading                         Berkshire,265.85310779656686,2016
+19,Aberdeen                        Grampian,239.2199588059846,2016
+20,Leicester                       Leicestershire,231.21539787020055,2016
+2,Edinburgh                       Lothian,1588.3558602720623,2015
+3,Manchester                      Manchester,1206.8264686846346,2015
+4,Birmingham                      West Midlands,1085.7142775499447,2015
+5,Glasgow                      Glasgow-Gtr/Stclyde,662.7434796924387,2015
+6,Liverpool                       Merseyside,601.8858766614726,2015
+7,Oxford                          Oxfordshire,581.0052842108247,2015
+8,Bristol                         Bristol,527.8415324271268,2015
+9,Brighton / Hove                 East Sussex,452.6275261060185,2015
+10,Cambridge                       Cambridgeshire,451.54795015552384,2015
+11,Cardiff                         Cardiff,352.973650854189,2015
+12,Bath                            Somerset,328.01178706209646,2015
+13,Inverness                       Highland,311.18216497418854,2015
+14,Leeds                           West Yorkshire,299.8413095186618,2015
+15,Newcastle-upon-Tyne             Tyne & Wear,265.9068886625744,2015
+16,York                            North Yorkshire,262.40951102757134,2015
+17,Southampton                     Hampshire,262.01525235929074,2015
+18,Reading                         Berkshire,245.29380088022367,2015
+19,Aberdeen                        Grampian,217.0561596361396,2015
+20,Nottingham                      Nottinghamshire,200.6864769781345,2015
+2,Edinburgh                       Lothian,1589.697831694351,2014
+3,Manchester                      Manchester,1059.2478900927567,2014
+4,Birmingham                      West Midlands,954.5643404679014,2014
+5,Glasgow                      Glasgow-Gtr/Stclyde,630.833900885439,2014
+6,Liverpool                       Merseyside,622.0214744237139,2014
+7,Oxford                          Oxfordshire,519.8272999624905,2014
+8,Bristol                         Bristol,456.8467611637603,2014
+9,Cambridge                       Cambridgeshire,442.0642117449385,2014
+10,Brighton / Hove                 East Sussex,424.9723408639759,2014
+11,Leeds                           West Yorkshire,368.58008768459433,2014
+12,York                            North Yorkshire,317.51517324426004,2014
+13,Cardiff                         Cardiff,306.3137285084164,2014
+14,Inverness                       Highland,256.7382639074885,2014
+15,Newcastle-upon-Tyne             Tyne & Wear,249.6683914537486,2014
+16,Bath                            Somerset,240.43765642812178,2014
+17,Aberdeen                        Grampian,238.99076637055873,2014
+18,Nottingham                      Nottinghamshire,221.17488050945053,2014
+19,Reading                         Berkshire,197.387104412685,2014
+20,Windsor                         Berkshire,192.2931400364231,2014
+2,Edinburgh                       Lothian,1315.711722036752,2013
+3,Manchester                      Manchester,1035.2909456230473,2013
+4,Birmingham                      West Midlands,946.5943553222718,2013
+5,Liverpool                       Merseyside,571.5078029138597,2013
+6,Glasgow                      Glasgow-Gtr/Stclyde,505.4737650861782,2013
+7,Oxford                          Oxfordshire,487.6188613598173,2013
+8,Cambridge                       Cambridgeshire,428.77585044702414,2013
+9,Bristol                         Bristol,425.5967389659251,2013
+10,Brighton / Hove                 East Sussex,416.65881731930614,2013
+11,Leeds                           West Yorkshire,305.9585012882205,2013
+12,Cardiff                         Cardiff,298.66656037299197,2013
+13,Bath                            Somerset,281.49546726621134,2013
+14,York                            North Yorkshire,270.10791680081223,2013
+15,Nottingham                      Nottinghamshire,247.66425628642986,2013
+16,Aberdeen                        Grampian,240.63803737308817,2013
+17,Southampton                     Hampshire,221.41965343133117,2013
+18,Inverness                       Highland,219.4395356122351,2013
+19,Newcastle-upon-Tyne             Tyne & Wear,202.02885815924265,2013
+20,Reading                         Berkshire,198.38043633342176,2013
+2,Edinburgh                       Lothian,1271.6772103371957,2012
+3,Manchester                      Manchester,972.3453260660735,2012
+4,Birmingham                      West Midlands,725.0935215018931,2012
+5,Liverpool                       Merseyside,564.8316967815429,2012
+6,Glasgow                      Glasgow-Gtr/Stclyde,526.7521591201074,2012
+7,Oxford                          Oxfordshire,450.75991250861057,2012
+8,Cambridge                       Cambridgeshire,417.4197074815759,2012
+9,Bristol                         Bristol,405.1597009297181,2012
+10,Brighton / Hove                 East Sussex,354.1245074519116,2012
+11,Leeds                           West Yorkshire,308.29092009613674,2012
+12,Cardiff                         Cardiff,300.7260119066874,2012
+13,Nottingham                      Nottinghamshire,221.91351711178484,2012
+14,Newcastle-upon-Tyne             Tyne & Wear,217.26146181590286,2012
+15,Bath                            Somerset,217.02597157008154,2012
+16,Inverness                       Highland,213.15827093955915,2012
+17,Aberdeen                        Grampian,212.8512666598974,2012
+18,York                            North Yorkshire,203.65445835023718,2012
+19,Reading                         Berkshire,199.8416561850351,2012
+20,Windsor                         Berkshire,191.30595264830137,2012
+2,Edinburgh                       Lothian,1352.6455367807127,2011
+3,Manchester                      Manchester,966.9322576607713,2011
+4,Birmingham                      West Midlands,760.2062062992721,2011
+5,Liverpool                       Merseyside,554.4982064792316,2011
+6,Oxford                          Oxfordshire,493.713434113571,2011
+7,Glasgow                      Glasgow-Gtr/Stclyde,478.9423015743798,2011
+8,Bristol                         Bristol,441.8011325758548,2011
+9,Cambridge                       Cambridgeshire,408.4479579349947,2011
+10,Leeds                           West Yorkshire,324.4971691534427,2011
+11,Brighton / Hove                 East Sussex,305.89906438135,2011
+12,Cardiff                         Cardiff,291.0777014698085,2011
+13,Aberdeen                        Grampian,255.65516875838208,2011
+14,Nottingham                      Nottinghamshire,252.41034034202985,2011
+15,Newcastle-upon-Tyne             Tyne & Wear,246.28151163543515,2011
+16,Bath                            Somerset,232.80941973840297,2011
+17,York                            North Yorkshire,222.31236068144207,2011
+18,Windsor                         Berkshire,221.793105267534,2011
+19,Inverness                       Highland,210.9195921196591,2011
+20,Reading                         Berkshire,193.44183114543083,2011
+2,Edinburgh                       Lothian,1275.5321766695351,2010
+3,Manchester                      Manchester,826.9337778398991,2010
+4,Birmingham                      West Midlands,745.5444463806933,2010
+5,Glasgow                      Glasgow-Gtr/Stclyde,547.6725658359223,2010
+6,Liverpool                       Merseyside,448.1677130640533,2010
+7,Oxford                          Oxfordshire,422.87486818832775,2010
+8,Cambridge                       Cambridgeshire,389.4736857209425,2010
+9,Bristol                         Bristol,379.9008231023043,2010
+10,Brighton / Hove                 East Sussex,299.58570027823055,2010
+11,Cardiff                         Cardiff,266.57079413951345,2010
+12,Bath                            Somerset,266.55933272983685,2010
+13,Inverness                       Highland,231.35388310174878,2010
+14,York                            North Yorkshire,227.4707942698675,2010
+15,Newcastle-upon-Tyne             Tyne & Wear,227.24203031419444,2010
+16,Nottingham                      Nottinghamshire,225.54121192016947,2010
+17,Leeds                           West Yorkshire,217.60600398839526,2010
+18,Aberdeen                        Grampian,168.2215398959339,2010
+19,Windsor                         Berkshire,166.47935827948987,2010
+20,Southampton                     Hampshire,161.55348876702067,2010
+2,Edinburgh                       Lothian,1345.7440807321977,2009
+3,Manchester                      Manchester,836.316724658826,2009
+4,Birmingham                      West Midlands,726.5502097323775,2009
+5,Glasgow                                   Glasgow-Gtr/Stclyde,632.1080209212176,2009
+6,Liverpool                                  Merseyside,469.0775850490045,2009
+7,Oxford                          Oxfordshire,441.8687688108805,2009
+8,Bristol                         Bristol,431.83992625275795,2009
+9,Cambridge                       Cambridgeshire,421.3761951571969,2009
+10,Brighton / Hove                 East Sussex,345.74707120782716,2009
+11,Cardiff                                    Cardiff,309.33378327839,2009
+12,Inverness                       Highland,255.7271948002881,2009
+13,Nottingham                      Nottinghamshire,247.67941665500604,2009
+14,Leeds                                     West Yorkshire,232.81050086321602,2009
+15,Aberdeen                        Grampian,227.83446999405274,2009
+16,Bath                            Somerset,222.60692494204545,2009
+17,York                            North Yorkshire,217.96047448248908,2009
+18,Newcastle-upon-Tyne             Tyne & Wear,217.34874041027086,2009
+19,Canterbury                      Kent,211.44128916297265,2009
+20,Reading                         Berkshire,198.7253533180488,2009
+2,Edinburgh                       Lothian,1190.6796991115073,2008
+3,Manchester                      Manchester,889.341575280095,2008
+4,Birmingham                      West Midlands,763.343385392191,2008
+5,Glasgow                      Glasgow-Gtr/Stclyde,629.351615974113,2008
+6,Liverpool                       Merseyside,552.7559309750213,2008
+7,Bristol                           Bristol,492.1765148333206,2008
+8,Oxford                          Oxfordshire,436.8229966077214,2008
+9,Cambridge                       Cambridgeshire,382.23643782096974,2008
+10,Cardiff                         Cardiff,342.14140440468225,2008
+11,Brighton / Hove                 East Sussex,331.10789386241396,2008
+12,Leeds                           West Yorkshire,325.65096894921,2008
+13,Nottingham                      Nottinghamshire,289.558725226298,2008
+14,Bath                            Somerset,253.81890804985574,2008
+15,York                            North Yorkshire,249.1459613868224,2008
+16,Newcastle-upon-Tyne             Tyne & Wear,244.29424822925162,2008
+17,Reading                         Berkshire,209.887003187932,2008
+18,Inverness                       Highland,196.65516783200545,2008
+19,Windsor                         Berkshire,187.72942482448212,2008
+20,Canterbury                      Kent,164.44123040186622,2008
+2,Edinburgh                       Lothian,1337.869180507849,2007
+3,Manchester                      Manchester,970.5398737599348,2007
+4,Glasgow                                Glasgow-Gtr/Stclyde,754.7192602137751,2007
+5,Birmingham                      West Midlands,699.9138571963898,2007
+6,Liverpool                                Merseyside,544.4192268309932,2007
+7,Bristol                                   Bristol,470.37286736367474,2007
+8,Oxford                                  Oxfordshire,460.3363566186832,2007
+9,Cambridge                       Cambridgeshire,376.01625725653423,2007
+10,Brighton / Hove                 East Sussex,324.80327355772494,2007
+11,Cardiff                                     Cardiff,303.9960592393301,2007
+12,Leeds                                     West Yorkshire,301.1380152123154,2007
+13,Newcastle-upon-Tyne             Tyne & Wear,278.09208373070294,2007
+14,Bath                                       Somerset,277.91432158800626,2007
+15,Nottingham                      Nottinghamshire,274.93789603440257,2007
+16,Inverness                       Highland,238.00451791849693,2007
+17,York                                        North Yorkshire,209.54844454344604,2007
+18,Reading                         Berkshire,181.77138350347434,2007
+19,Windsor                                   Berkshire,167.34184616852855,2007
+20,Canterbury                      Kent,155.5775695220662,2007
+2,Edinburgh                       Lothian,1338.2756962265964,2006
+3,Manchester                      Manchester,912.4184426600939,2006
+4,Birmingham                      West Midlands,779.0366242363508,2006
+5,Glasgow                      Glasgow-Gtr/Stclyde,740.6194738306071,2006
+6,Liverpool                       Merseyside,624.9491798776206,2006
+7,Oxford                          Oxfordshire,448.51034115414836,2006
+8,Bristol                           Bristol,403.4454840075544,2006
+9,Cardiff                         Cardiff,354.53906428646144,2006
+10,Cambridge                       Cambridgeshire,348.37500699349454,2006
+11,Newcastle-upon-Tyne             Tyne & Wear,316.5981905699953,2006
+12,Leeds                           West Yorkshire,292.2544197057135,2006
+13,Brighton / Hove                 East Sussex,264.6474498029102,2006
+14,York                            North Yorkshire,252.7944834981424,2006
+15,Inverness                       Highland,251.60531441071078,2006
+16,Bath                            Somerset,244.80149376741232,2006
+17,Nottingham                      Nottinghamshire,219.3874469276181,2006
+18,Reading                         Berkshire,201.50085203316647,2006
+19,Aberdeen                        Grampian,194.84651721223437,2006
+20,Chester                         Cheshire,173.06960159434254,2006
+2,Edinburgh,1134.1891953707554,2005
+3,Manchester,824.3564043971439,2005
+4,Birmingham,728.2082943521834,2005
+5,Glasgow,684.2634810020478,2005
+6,Liverpool,438.0426376052056,2005
+7,Oxford,436.8889270170619,2005
+8,Cambridge,415.62694138246025,2005
+9,Bristol,398.3420728251205,2005
+10,Brighton / Hove,331.99257220100975,2005
+13,Bath,269.3945452019658,2005
+14,Newcastle-upon-Tyne,266.27732466717936,2005
+15,York,246.29710657523339,2005
+16,Inverness,226.73315083031343,2005
+17,Leeds,201.78884179640872,2005
+18,Reading,191.13629058121884,2005
+19,Coventry,163.92905562680917,2005
+20,Luton,148.10139633482706,2005
+2,Edinburgh,940.0,2004
+3,Manchester,770.0,2004
+4,Birmingham,730.0,2004
+5,Glasgow,540.0,2004
+6,Oxford,400.0,2004
+7,Bristol,350.0,2004
+8,Cambridge,340.0,2004
+9,Cardiff,310.0,2004
+10,York,290.0,2004
+11,Brighton/Hove,270.0,2004
+12,Newcastle-upon-Tyne,260.0,2004
+13,Bath,250.0,2004
+14,Nottingham,230.0,2004
+15,Inverness,220.0,2004
+16,Liverpool,210.0,2004
+17,Leeds,190.0,2004
+18,Coventry,180.0,2004
+19,Reading,160.0,2004
+20,Leicester,150.0,2004
+2,Edinburgh,770.0,2003
+3,Manchester,740.0,2003
+4,Birmingham,720.0,2003
+5,Glasgow,420.0,2003
+6,Oxford,360.0,2003
+7,Cambridge,310.0,2003
+8,Bristol,290.0,2003
+11,Cardiff,250.0,2003
+15,Newcastle-upon-Tyne,200.0,2003
+16,Coventry,180.0,2003
+2,Edinburgh,850.0,2002
+3,Birmingham,670.0,2002
+4,Manchester,590.0,2002
+5,Glasgow,400.0,2002
+6,Oxford,390.0,2002
+7,Bristol,310.0,2002
+10,Newcastle-upon-Tyne,240.0,2002
+15,Liverpool,190.0,2002
+16,Inverness,180.0,2002
+17,Coventry,160.0,2002
+20,Leeds,140.0,2002
+2,Edinburgh,850.0,2001
+3,Manchester,550.0,2001
+4,Birmingham,450.0,2001
+5,Glasgow,400.0,2001
+6,Oxford,360.0,2001
+7,Bristol,310.0,2001
+8,Cambridge,260.0,2001
+9,Cardiff,250.0,2001
+12,Bath,220.0,2001
+13,Newcastle-upon-Tyne,180.0,2001
+14,Reading,170.0,2001
+17,Nottingham,140.0,2001
+2,Edinburgh,910.0,2000
+3,Manchester,560.0,2000
+4,Birmingham,520.0,2000
+5,Glasgow,430.0,2000
+6,Oxford,410.0,2000
+7,Cambridge,370.0,2000
+8,Bristol,360.0,2000
+9,York,310.0,2000
+10,Bath,300.0,2000
+11,Brighton / Hove,260.0,2000
+12,Cardiff,240.0,2000
+13,Inverness,220.0,2000
+16,Newcastle-upon-Tyne,180.0,2000
+20,Bournemouth,150.0,2000
+2,Edinburgh,980.0,1999
+3,Manchester,540.0,1999
+4,Glasgow,520.0,1999
+5,Birmingham,500.0,1999
+6,Oxford,390.0,1999
+7,Cambridge,350.0,1999
+10,York,270.0,1999
+17,Reading,170.0,1999
+18,Chester,160.0,1999
